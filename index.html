@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Founder BOS | Business Operating System for Founder Led Companies</title>
+<meta name="description" content="Founder BOS helps founder led businesses doing $3M to $20M build systems, accountability, visibility and founder freedom before adding AI. Founding client intake now open.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://founderbos.com.au/">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Founder BOS | Your business, built to run without you">
+<meta property="og:description" content="Systems, accountability, visibility, founder freedom, then AI. Founder BOS helps founder led businesses pass the week off test.">
+<meta property="og:url" content="https://founderbos.com.au/">
+<meta property="og:site_name" content="Founder BOS">
+
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Founder BOS">
+<meta name="twitter:description" content="Your business, built to run without you.">
+<meta name="theme-color" content="#0A0E1A">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Founder BOS",
+  "url": "https://founderbos.com.au/",
+  "email": "hello@founderbos.com.au",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Melbourne",
+    "addressRegion": "VIC",
+    "addressCountry": "AU"
+  },
+  "description": "Founder BOS helps founder led businesses build systems, accountability, visibility and founder freedom before adding AI."
+}
+</script>
+
+<style>
+  :root{
+    --bg:#0A0E1A;
+    --surface:#111827;
+    --card:#161D2F;
+    --border:#1E2A42;
+    --text:#F0F2F5;
+    --muted:#8A94A6;
+    --accent:#FF6B00;
+    --green:#22C55E;
+    --red:#EF4444;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--bg);
+    color:var(--text);
+    font-family:'Barlow',sans-serif;
+    font-size:17px;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:1060px;margin:0 auto;padding:0 24px}
+
+  header{
+    border-bottom:1px solid var(--border);
+    background:rgba(10,14,26,.85);
+    backdrop-filter:blur(8px);
+    position:sticky;top:0;z-index:10;
+  }
+  .bar{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .wordmark{
+    font-family:'Barlow Condensed',sans-serif;
+    font-weight:800;font-size:1.45rem;letter-spacing:.04em;
+    text-transform:uppercase;color:var(--text);text-decoration:none;
+  }
+  .wordmark span{color:var(--accent)}
+  .status{
+    display:flex;align-items:center;gap:8px;
+    font-size:.78rem;font-weight:600;letter-spacing:.14em;
+    text-transform:uppercase;color:var(--muted);
+  }
+  .dot{width:8px;height:8px;border-radius:50%;background:var(--accent);
+    animation:pulse 2.4s ease-in-out infinite}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+
+  .hero{padding:96px 0 64px}
+  .eyebrow{
+    font-size:.8rem;font-weight:600;letter-spacing:.22em;
+    text-transform:uppercase;color:var(--muted);margin-bottom:22px;
+  }
+  h1{
+    font-family:'Barlow Condensed',sans-serif;
+    font-weight:800;text-transform:uppercase;
+    font-size:clamp(2.6rem,7vw,5.2rem);
+    line-height:.98;letter-spacing:.01em;max-width:18ch;
+  }
+  h1 em{font-style:normal;color:var(--accent)}
+  .hero p.lede{margin-top:26px;max-width:56ch;font-size:1.1rem;color:var(--muted)}
+  .hero p.lede strong{color:var(--text);font-weight:600}
+
+  .breaklist{
+    margin-top:44px;border:1px solid var(--border);
+    background:var(--card);border-radius:10px;
+    max-width:560px;overflow:hidden;
+  }
+  .breaklist .head{
+    padding:12px 18px;border-bottom:1px solid var(--border);
+    font-size:.74rem;font-weight:600;letter-spacing:.18em;
+    text-transform:uppercase;color:var(--muted);
+    display:flex;justify-content:space-between;align-items:center;
+  }
+  .breaklist .head b{color:var(--red);font-weight:600;letter-spacing:.18em}
+  .breaklist ul{list-style:none}
+  .breaklist li{
+    display:flex;align-items:baseline;gap:12px;
+    padding:13px 18px;border-bottom:1px solid var(--border);
+    font-size:.98rem;color:var(--text);
+    opacity:0;transform:translateY(6px);
+    animation:rise .5s ease forwards;
+  }
+  .breaklist li:last-child{border-bottom:none}
+  .breaklist li .day{
+    font-family:'Barlow Condensed',sans-serif;font-weight:700;
+    text-transform:uppercase;font-size:.82rem;letter-spacing:.1em;
+    color:var(--muted);min-width:34px;
+  }
+  .breaklist li:nth-child(1){animation-delay:.4s}
+  .breaklist li:nth-child(2){animation-delay:.9s}
+  .breaklist li:nth-child(3){animation-delay:1.4s}
+  .breaklist li:nth-child(4){animation-delay:1.9s}
+  .breaklist li:nth-child(5){animation-delay:2.4s}
+  .breaklist li.answer{
+    background:rgba(34,197,94,.06);color:var(--text);
+    font-weight:500;animation-delay:3.1s;
+  }
+  .breaklist li.answer .day{color:var(--green)}
+  @keyframes rise{to{opacity:1;transform:translateY(0)}}
+  @media (prefers-reduced-motion: reduce){
+    .breaklist li{animation:none;opacity:1;transform:none}
+    .dot{animation:none}
+  }
+
+  .method{padding:72px 0;border-top:1px solid var(--border)}
+  h2{
+    font-family:'Barlow Condensed',sans-serif;font-weight:700;
+    text-transform:uppercase;font-size:clamp(1.5rem,3vw,2.1rem);
+    letter-spacing:.02em;margin-bottom:10px;
+  }
+  .method .sub{color:var(--muted);max-width:62ch;margin-bottom:36px}
+  .steps{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+  .step{
+    background:var(--card);border:1px solid var(--border);
+    border-radius:10px;padding:20px 18px;
+  }
+  .step .n{
+    font-family:'Barlow Condensed',sans-serif;font-weight:800;
+    font-size:1.05rem;color:var(--muted);letter-spacing:.06em;
+  }
+  .step h3{
+    font-family:'Barlow Condensed',sans-serif;font-weight:700;
+    text-transform:uppercase;font-size:1.18rem;letter-spacing:.03em;
+    margin:8px 0 6px;
+  }
+  .step p{font-size:.9rem;color:var(--muted);line-height:1.5}
+  .step:last-child{border-color:rgba(255,107,0,.45)}
+  .step:last-child .n{color:var(--accent)}
+
+  .waitlist{padding:72px 0 88px;border-top:1px solid var(--border)}
+  .panel{
+    background:var(--surface);border:1px solid var(--border);
+    border-radius:12px;padding:44px 40px;
+    display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center;
+  }
+  .panel .pitch p{color:var(--muted);margin-top:10px;max-width:46ch}
+  .panel .pitch p strong{color:var(--text)}
+  form{display:flex;flex-direction:column;gap:12px}
+  label{font-size:.8rem;font-weight:600;letter-spacing:.14em;
+    text-transform:uppercase;color:var(--muted)}
+  input[type=email]{
+    background:var(--bg);border:1px solid var(--border);
+    border-radius:8px;padding:14px 16px;color:var(--text);
+    font-family:'Barlow',sans-serif;font-size:1rem;width:100%;
+  }
+  input[type=email]::placeholder{color:#5B6578}
+  input[type=email]:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:transparent}
+  .hidden-field{position:absolute;left:-5000px;height:1px;width:1px;overflow:hidden}
+  button{
+    background:var(--accent);color:#0A0E1A;border:none;border-radius:8px;
+    padding:15px 18px;cursor:pointer;
+    font-family:'Barlow Condensed',sans-serif;font-weight:800;
+    text-transform:uppercase;letter-spacing:.08em;font-size:1.1rem;
+    transition:transform .12s ease, filter .12s ease;
+  }
+  button:hover{filter:brightness(1.07)}
+  button:active{transform:scale(.98)}
+  button:focus-visible{outline:2px solid var(--text);outline-offset:2px}
+  .fineprint{font-size:.82rem;color:var(--muted)}
+  .fineprint a{color:var(--muted)}
+  .fineprint a:hover{color:var(--text)}
+
+  footer{border-top:1px solid var(--border);padding:26px 0 40px}
+  .foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
+    font-size:.85rem;color:var(--muted)}
+  .foot a{color:var(--muted);text-decoration:none;border-bottom:1px solid var(--border)}
+  .foot a:hover{color:var(--text)}
+
+  @media (max-width:880px){
+    .steps{grid-template-columns:repeat(2,1fr)}
+    .step:last-child{grid-column:span 2}
+    .panel{grid-template-columns:1fr;padding:32px 24px}
+    .hero{padding:72px 0 52px}
+  }
+  @media (max-width:520px){
+    .steps{grid-template-columns:1fr}
+    .step:last-child{grid-column:span 1}
+    .status{display:none}
+  }
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="wordmark" href="https://founderbos.com.au/" aria-label="Founder BOS homepage">Founder <span>BOS</span></a>
+    <div class="status"><span class="dot"></span>Founding client intake open</div>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <p class="eyebrow">The Week Off Test</p>
+    <h1>If you took five days off starting Monday, <em>what breaks?</em></h1>
+    <p class="lede">Most founder led businesses fail that question by Wednesday. <strong>Founder BOS is the operating partner that fixes it</strong> — we build the systems, set the accountability, surface the numbers, and hand you your time back. For founder led businesses doing $3M to $20M.</p>
+
+    <div class="breaklist" aria-label="What breaks during a week away, and the fix">
+      <div class="head"><span>Five days. Phone off.</span><b>Most businesses</b></div>
+      <ul>
+        <li><span class="day">Mon</span>Quotes stop. You are the only one who can price the work.</li>
+        <li><span class="day">Tue</span>The team starts ringing. Every decision still routes through you.</li>
+        <li><span class="day">Wed</span>A job drifts over budget. Nobody notices, because nobody is watching the numbers.</li>
+        <li><span class="day">Thu</span>An enquiry goes cold. No one owns the follow up.</li>
+        <li><span class="day">Fri</span>You come home to a backlog that costs you the next fortnight.</li>
+        <li class="answer"><span class="day">✓</span>A Founder BOS business runs the week without you. That is the test we build to pass.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="method">
+    <div class="wrap">
+      <h2>The order matters</h2>
+      <p class="sub">Everyone wants to start with AI. We finish with it, because automation built on chaos just makes the chaos faster. The sequence is the method.</p>
+
+      <div class="steps">
+        <div class="step">
+          <div class="n">01</div>
+          <h3>Systems</h3>
+          <p>The way your business runs gets written down, so it stops living in your head.</p>
+        </div>
+        <div class="step">
+          <div class="n">02</div>
+          <h3>Accountability</h3>
+          <p>Every number gets an owner. Decisions stop queuing at your desk.</p>
+        </div>
+        <div class="step">
+          <div class="n">03</div>
+          <h3>Visibility</h3>
+          <p>Margins, cash, and jobs at risk, seen weekly. No more finding out at BAS time.</p>
+        </div>
+        <div class="step">
+          <div class="n">04</div>
+          <h3>Founder freedom</h3>
+          <p>You move back to the work only you can do. The week off test gets passed.</p>
+        </div>
+        <div class="step">
+          <div class="n">05</div>
+          <h3>Then AI</h3>
+          <p>Automation lands last, on top of systems that work, so it actually sticks.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="waitlist" id="waitlist">
+    <div class="wrap">
+      <div class="panel">
+        <div class="pitch">
+          <h2>Founding client places are limited</h2>
+          <p>We take on a small number of founder led businesses at founding client rates, in exchange for honest feedback and a case study. <strong>Join the waitlist and we will be in touch when intake opens for your industry.</strong></p>
+        </div>
+
+        <form name="founderbos-waitlist" id="waitlistForm" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thank-you.html">
+          <input type="hidden" name="form-name" value="founderbos-waitlist">
+          <input type="hidden" name="submitted_at" id="submitted_at">
+          <input type="hidden" name="source_page" value="Founder BOS homepage">
+
+          <p class="hidden-field">
+            <label>Do not fill this out if you are human: <input name="bot-field"></label>
+          </p>
+
+          <label for="email">Your email</label>
+          <input type="email" id="email" name="email" placeholder="you@yourbusiness.com.au" required autocomplete="email">
+
+          <button type="submit">Join the waitlist</button>
+
+          <p class="fineprint">No spam, no newsletter. One email when intake opens.</p>
+          <p class="fineprint">We store your email to contact you about intake and nothing else. Ask us to delete it any time. <a href="/privacy.html">Privacy</a></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>Founder BOS · Melbourne, Australia</span>
+    <span><a href="/privacy.html">Privacy</a> &nbsp;·&nbsp; <a href="mailto:hello@founderbos.com.au">hello@founderbos.com.au</a></span>
+  </div>
+</footer>
+
+<script>
+  document.getElementById("waitlistForm").addEventListener("submit", function () {
+    document.getElementById("submitted_at").value = new Date().toISOString();
+  });
+</script>
+
+</body>
+</html>
